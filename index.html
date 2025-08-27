@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Plano interactivo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Plano de lotes</h1>
+  <div id="map">
+    <svg id="plan" viewBox="0 0 500 300" width="500" height="300">
+      <rect x="0" y="0" width="500" height="300" fill="#fafafa" stroke="#000" />
+      <g id="grid" stroke="#ccc">
+        <!-- Líneas verticales -->
+        <line x1="100" y1="0" x2="100" y2="300" />
+        <line x1="200" y1="0" x2="200" y2="300" />
+        <line x1="300" y1="0" x2="300" y2="300" />
+        <line x1="400" y1="0" x2="400" y2="300" />
+        <!-- Líneas horizontales -->
+        <line x1="0" y1="100" x2="500" y2="100" />
+        <line x1="0" y1="200" x2="500" y2="200" />
+      </g>
+    </svg>
+  </div>
+  <div id="info">
+    <p>Haz clic en un lote para alternar su estado.</p>
+    <ul>
+      <li><span class="legend sold"></span> Vendido</li>
+      <li><span class="legend reserved"></span> Separado</li>
+      <li><span class="legend free"></span> Libre</li>
+    </ul>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
